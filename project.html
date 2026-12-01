@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study — Raj</title>
+    <link rel="icon" type="image/png" href="IMG_0434.PNG">
+
+    <!-- Fonts: Uncut Sans + Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/uncut-sans@5.2.5/400.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/uncut-sans@5.2.5/500.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fontsource/uncut-sans@5.2.5/600.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+    <!-- Lenis Smooth Scroll -->
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+    <script src="projects-data.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark');
+    </script>
+</head>
+
+<body class="case-body">
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-label" id="cursorLabel"></span></div>
+
+    <!-- Global Top Header -->
+    <header class="head cs-head">
+        <a href="index.html#top" class="name-stack" aria-label="Raj Home">
+            <span>RAJ</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Primary Navigation">
+            <a href="index.html#work" class="roll" data-roll>WORK</a>
+            <a href="index.html#capabilities" class="roll" data-roll>SKILLS</a>
+            <a href="index.html#about" class="roll" data-roll>ABOUT</a>
+            <a href="index.html#contact" class="roll" data-roll>CONTACT</a>
+            <button class="theme-switch" id="csThemeBtn" type="button" aria-label="Toggle Dark Mode">
+                <span class="ts-orb"></span>
+                <span class="ts-label">NIGHT MODE</span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="cs-main" id="top">
+        <div class="container">
+            <!-- Back Pill -->
+            <div class="cs-back-row">
+                <a href="index.html#work" class="pill pill-outline pill-sm">
+                    <span class="pl-roll"><span>&larr; ALL PROJECTS</span><span>&larr; ALL PROJECTS</span></span>
+                </a>
+                <span class="meta" id="csCounter">01 / 10</span>
+            </div>
+
+            <!-- Case Study Hero -->
+            <section class="cs-hero">
+                <h1 class="cs-title" id="csTitle">PROJECT</h1>
+                <p class="cs-lead" id="csLead"></p>
+
+                <!-- 4-Column Hairline Metadata Grid -->
+                <div class="cs-meta-grid">
+                    <div class="cs-meta-cell">
+                        <span class="meta">ROLE</span>
+                        <p id="csRole"></p>
+                    </div>
+                    <div class="cs-meta-cell">
+                        <span class="meta">CLIENT</span>
+                        <p id="csClient"></p>
+                    </div>
+                    <div class="cs-meta-cell">
+                        <span class="meta">YEAR</span>
+                        <p id="csYear"></p>
+                    </div>
+                    <div class="cs-meta-cell">
+                        <span class="meta">STACK</span>
+                        <p id="csStack"></p>
+                    </div>
+                </div>
+
+                <!-- Full-Width Clickable Hero Screenshot -->
+                <figure class="cs-figure">
+                    <button type="button" class="cs-img-btn" id="csZoomBtn" aria-label="Enlarge screenshot">
+                        <img src="" alt="" id="csHeroImg">
+                    </button>
+                    <figcaption class="meta cs-caption" id="csCaption"></figcaption>
+                </figure>
+            </section>
+
+            <!-- 01. THE BRIEF -->
+            <section class="cs-section">
+                <div class="cs-sec-left">
+                    <span class="eyebrow">THE BRIEF</span>
+                </div>
+                <div class="cs-sec-right">
+                    <p class="cs-big-p" id="csBrief"></p>
+                </div>
+            </section>
+
+            <!-- 02. APPROACH -->
+            <section class="cs-section">
+                <div class="cs-sec-left">
+                    <span class="eyebrow">APPROACH</span>
+                </div>
+                <div class="cs-sec-right">
+                    <p class="cs-big-p" id="csApproach"></p>
+                    <div class="cs-tags" id="csTags"></div>
+                </div>
+            </section>
+
+            <!-- 03. DETAILS & TRADE-OFFS -->
+            <section class="cs-section">
+                <div class="cs-sec-left">
+                    <span class="eyebrow">DETAILS</span>
+                </div>
+                <div class="cs-sec-right">
+                    <ul class="cs-list" id="csHighlights"></ul>
+
+                    <div class="cs-callout">
+                        <span class="meta">TRADE-OFFS &amp; DECISIONS</span>
+                        <p id="csTradeoff"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 04. RESULTS (3-Column Metrics Strip) -->
+            <section class="cs-section">
+                <div class="cs-sec-left">
+                    <span class="eyebrow">RESULTS</span>
+                </div>
+                <div class="cs-sec-right">
+                    <div class="cs-metrics" id="csMetrics"></div>
+
+                    <!-- Try It Yourself Live Banner -->
+                    <div class="cs-live-banner">
+                        <div>
+                            <span class="meta">TRY IT YOURSELF</span>
+                            <p class="cs-banner-sub">Explore the live production deployment directly in your browser.</p>
+                        </div>
+                        <a href="#" target="_blank" rel="noopener" class="pill pill-solid" id="csLiveBtn">
+                            <span class="pl-roll"><span>OPEN LIVE SITE &#8599;</span><span>OPEN LIVE SITE &#8599;</span></span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom Project Navigation Bar -->
+            <nav class="cs-proj-nav" aria-label="Projects Navigation">
+                <a href="index.html#work" class="roll" data-roll>&larr; ALL PROJECTS</a>
+                <a href="#" class="cs-next-link" id="csNextLink">
+                    <span class="meta">NEXT PROJECT</span>
+                    <span class="cs-next-title" id="csNextTitle">NEXT &rarr;</span>
+                </a>
+            </nav>
+        </div>
+    </main>
+
+    <!-- Minimal Case Study Footer -->
+    <footer class="cs-footer">
+        <div class="container cs-footer-inner">
+            <span class="meta">RAJSHAHI, BANGLADESH</span>
+            <a href="#top" class="roll" data-roll>BACK TO TOP &uarr;</a>
+            <span class="meta">&copy; 2026 RAJ</span>
+        </div>
+    </footer>
+
+    <!-- Enlarged Screen Lightbox Dialog -->
+    <div class="modal-overlay" id="csLightbox" aria-hidden="true">
+        <div class="modal-backdrop" id="csLightboxCloseBg"></div>
+        <div class="modal-card cert-card-modal">
+            <button class="modal-close" type="button" id="csLightboxClose" aria-label="Close">&times;</button>
+            <img src="" alt="" id="csLightboxImg">
+            <p class="meta" id="csLightboxCap"></p>
+        </div>
+    </div>
+
+    <script>
+        (() => {
+            const list = window.PROJECTS_DATA || [];
+            const params = new URLSearchParams(window.location.search);
+            const slug = params.get('slug');
+            let idx = list.findIndex((p) => p.slug === slug);
+            if (idx < 0) idx = 0;
+
+            const p = list[idx];
+            const nextP = list[(idx + 1) % list.length];
+
+            if (p) {
+                document.title = `${p.title} — Case Study | Raj`;
+                document.getElementById('csCounter').textContent = p.num;
+                document.getElementById('csTitle').textContent = p.title;
+                document.getElementById('csLead').innerHTML = p.desc;
+                document.getElementById('csRole').textContent = p.role;
+                document.getElementById('csClient').textContent = p.client;
+                document.getElementById('csYear').textContent = p.year;
+                document.getElementById('csStack').textContent = p.stack;
+
+                const heroImg = document.getElementById('csHeroImg');
+                heroImg.src = p.img;
+                heroImg.alt = p.title;
+                document.getElementById('csCaption').textContent = p.caption;
+
+                document.getElementById('csBrief').textContent = p.brief;
+                document.getElementById('csApproach').textContent = p.approach;
+                document.getElementById('csTags').innerHTML = p.tags.map((t) => `<span>${t}</span>`).join('');
+                document.getElementById('csHighlights').innerHTML = p.highlights.map((h) => `<li>${h}</li>`).join('');
+                document.getElementById('csTradeoff').textContent = p.tradeoff;
+                document.getElementById('csMetrics').innerHTML = p.metrics.map((m) => `
+                    <div class="cs-metric">
+                        <span class="cs-metric-val">${m.value}</span>
+                        <span class="meta">${m.label}</span>
+                    </div>
+                `).join('');
+                document.getElementById('csLiveBtn').href = p.live;
+
+                // Next project link
+                const nextLink = document.getElementById('csNextLink');
+                nextLink.href = `project.html?slug=${nextP.slug}`;
+                document.getElementById('csNextTitle').innerHTML = `${nextP.title} &rarr;`;
+
+                // Enlarged screenshot lightbox
+                const lb = document.getElementById('csLightbox');
+                const openLb = () => {
+                    document.getElementById('csLightboxImg').src = p.img;
+                    document.getElementById('csLightboxImg').alt = p.title;
+                    document.getElementById('csLightboxCap').textContent = p.caption;
+                    lb.classList.add('active');
+                    lb.setAttribute('aria-hidden', 'false');
+                };
+                const closeLb = () => {
+                    lb.classList.remove('active');
+                    lb.setAttribute('aria-hidden', 'true');
+                };
+                document.getElementById('csZoomBtn').addEventListener('click', openLb);
+                document.getElementById('csLightboxClose').addEventListener('click', closeLb);
+                document.getElementById('csLightboxCloseBg').addEventListener('click', closeLb);
+                document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLb(); });
+            }
+
+            // Per-character roll links
+            document.querySelectorAll('[data-roll]').forEach((el) => {
+                const text = el.textContent;
+                el.textContent = '';
+                [...text].forEach((char, i) => {
+                    const span = document.createElement('span');
+                    span.className = 'ch';
+                    span.style.setProperty('--i', i);
+                    span.textContent = char;
+                    el.appendChild(span);
+                });
+            });
+
+            // Dark/Paper theme toggle
+            const html = document.documentElement;
+            const themeBtn = document.getElementById('csThemeBtn');
+            const syncLbl = () => {
+                const lbl = themeBtn.querySelector('.ts-label');
+                if (lbl) lbl.textContent = html.classList.contains('dark') ? 'BACK TO PAPER' : 'NIGHT MODE';
+            };
+            syncLbl();
+            themeBtn.addEventListener('click', () => {
+                const isDark = html.classList.toggle('dark');
+                localStorage.setItem('theme', isDark ? 'dark' : 'light');
+                syncLbl();
+            });
+
+            // Custom difference cursor
+            const cursor = document.getElementById('cursor');
+            const cursorLabel = document.getElementById('cursorLabel');
+            if (cursor && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+                let cx = window.innerWidth / 2, cy = window.innerHeight / 2, tx = cx, ty = cy;
+                window.addEventListener('mousemove', (e) => { tx = e.clientX; ty = e.clientY; cursor.classList.add('visible'); }, { passive: true });
+                window.addEventListener('mouseleave', () => cursor.classList.remove('visible'));
+                document.addEventListener('mouseover', (e) => {
+                    const t = e.target.closest('a, button');
+                    if (!t) return;
+                    if (t.id === 'csZoomBtn') { cursorLabel.textContent = 'ZOOM'; cursor.classList.add('has-label'); }
+                    else cursor.classList.add('hover');
+                });
+                document.addEventListener('mouseout', (e) => {
+                    if (e.target.closest('a, button')) { cursor.classList.remove('hover', 'has-label'); cursorLabel.textContent = ''; }
+                });
+                (function tick() {
+                    cx += (tx - cx) * 0.16; cy += (ty - cy) * 0.16;
+                    cursor.style.left = `${cx}px`; cursor.style.top = `${cy}px`;
+                    requestAnimationFrame(tick);
+                })();
+            }
+
+            // Lenis smooth scroll
+            window.addEventListener('load', () => {
+                if (typeof Lenis === 'undefined') return;
+                const lenis = new Lenis({ duration: 1.8, wheelMultiplier: 0.7, smoothWheel: true });
+                (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })(0);
+            });
+        })();
+    </script>
+</body>
+
+</html>
